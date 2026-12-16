@@ -34,8 +34,6 @@ struct CurrentCard: View {
                 .font(.system(size: 54, weight: .medium, design: .rounded))
                 .monospacedDigit()
                 .foregroundStyle(lowTime ? Color.orange : Color.primary)
-                .contentTransition(.numericText(countsDown: true))
-                .animation(.snappy, value: Int(store.remaining.rounded(.up)))
             ProgressBar(value: store.progress, tint: lowTime ? .orange : .accentColor)
             if let conflict {
                 ConflictLabel(meeting: conflict)

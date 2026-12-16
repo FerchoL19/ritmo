@@ -36,8 +36,6 @@ struct CompactBar: View {
                     .font(.system(size: 22, weight: .medium, design: .rounded))
                     .monospacedDigit()
                     .foregroundStyle(lowTime ? Color.orange : Color.primary)
-                    .contentTransition(.numericText(countsDown: true))
-                    .animation(.snappy, value: Int(store.remaining.rounded(.up)))
                 RoundButton(
                     symbol: store.isRunning ? "pause.fill" : "play.fill",
                     size: 32,
